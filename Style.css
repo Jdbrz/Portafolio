@@ -1,0 +1,60 @@
+.body{
+    margin: 0cm;
+    font-family: "Noto Sans", sans-serif;
+}
+h1,h2,h3,h4,h5{
+    font-family: "Fjalla One", sans-serif;
+}
+.cover{
+    height: 600px;
+    background-image:url(https://images6.alphacoders.com/136/1365617.jpeg);
+    color: white;
+    background-size: cover;
+    background-color: rgba(0,0,0,0.5);
+    background-blend-mode: darken;
+}
+.card{
+    border: 0 !important;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06);
+}
+.card-title{
+    min-height: 3rem;
+}
+.card-text{
+    min-height: 10rem;
+}
+.product-stripe, .slider{
+    overflow-x: scroll;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+.stripe-container, .slider-container{
+    display: flex;
+}
+.stripe-container .card{
+    width: 300px;
+    flex-shrink: 0;
+    margin-right: 2rem;
+}
+.slider{
+    overflow-x: hidden;
+}
+.slider-container{
+    transform: translateX(0);
+    animation: steps(sliders) 2s infinite;
+}
+.image-container{
+    width: 100%;
+    padding-top: 56.25%;
+    background-size: cover;
+    background-position: center;
+    flex-shrink: 0;
+}
+@keyframes sliders{
+    0%{
+        transform: translateX(0);
+    }
+    100%{
+        transform: translateX(-100);
+    }
+}
